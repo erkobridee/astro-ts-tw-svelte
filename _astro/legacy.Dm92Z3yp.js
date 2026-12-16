@@ -1,0 +1,1 @@
+import{G as e}from"./client.CIRp2oKj.js";e();

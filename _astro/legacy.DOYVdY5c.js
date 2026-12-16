@@ -1,1 +1,0 @@
-import{G as e}from"./client.DLfEUFfP.js";e();
