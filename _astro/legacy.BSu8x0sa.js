@@ -1,0 +1,1 @@
+import{G as e}from"./client.D73rsUP5.js";e();
