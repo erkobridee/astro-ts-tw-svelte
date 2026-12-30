@@ -1,1 +1,0 @@
-import{G as e}from"./client.BSQlUigS.js";e();
